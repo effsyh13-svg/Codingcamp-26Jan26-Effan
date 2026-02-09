@@ -1,0 +1,78 @@
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+#calculator {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%);
+  border-radius: 25px;
+  max-width: 500px;
+  overflow: hidden;
+  box-shadow:
+    0 20px 60px rgba(0, 0, 0, 0.5),
+    0 0 80px rgba(102, 126, 234, 0.2);
+  transition:
+    transform 0.3s ease,
+    box-shadow 0.3s ease;
+}
+#calculator:hover {
+  transform: translateY(-5px);
+  box-shadow:
+    0 25px 70px rgba(0, 0, 0, 0.6),
+    0 0 100px rgba(102, 126, 234, 0.3);
+}
+#display {
+  width: 100%;
+  padding: 20px;
+  font-size: 5rem;
+  text-align: left;
+  border: none;
+  background: linear-gradient(135deg, #0f3460 0%, #16213e 100%);
+  color: #fff;
+  font-weight: 600;
+  letter-spacing: 2px;
+}
+
+#keys {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 10px;
+  padding: 25px;
+}
+button {
+  width: 100px;
+  height: 100px;
+  border-radius: 20px;
+  border: none;
+  background: linear-gradient(135deg, #2d2d44 0%, #1a1a2e 100%);
+  color: white;
+  font-size: 2.5rem;
+  font-weight: bold;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+}
+button:hover {
+  background: linear-gradient(135deg, #3d3d54 0%, #2a2a3e 100%);
+  box-shadow: 0 8px 20px rgba(102, 126, 234, 0.3);
+  transform: translateY(-3px);
+}
+button:active {
+  background: linear-gradient(135deg, #1d1d34 0%, #0a0a1e 100%);
+  transform: translateY(-1px);
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.4);
+}
+.operator-btn {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+}
+.operator-btn:hover {
+  background: linear-gradient(135deg, #7c8ff0 0%, #8a5bb5 100%);
+  box-shadow: 0 8px 25px rgba(102, 126, 234, 0.5);
+}
+.operator-btn:active {
+  background: linear-gradient(135deg, #5a6fd6 0%, #6a3b92 100%);
+}
